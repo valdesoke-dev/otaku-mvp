@@ -1,0 +1,70 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body.forgot-bg {
+  /* Fond de page */
+  background: linear-gradient(135deg, #0D1B2A, #1B263B);
+  font-family: Arial, sans-serif;
+  color: #fff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  margin: 0;
+}
+
+.form-container {
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(6px);
+  padding: 2rem;
+  border-radius: 12px;
+  width: 100%;
+  max-width: 400px;
+}
+
+.form-container h1 {
+  margin-top: 0;
+  font-size: 1.8rem;
+}
+
+.form-container p {
+  font-size: 0.9rem;
+  line-height: 1.4;
+  margin-bottom: 1rem;
+}
+
+.form-container input[type="email"] {
+  width: 100%;
+  padding: 0.75rem;
+  margin-bottom: 1rem;
+  border: none;
+  border-radius: 6px;
+  outline: none;
+}
+
+.form-container button {
+  width: 100%;
+  padding: 0.75rem;
+  background: #00c16e;
+  color: #fff;
+  font-weight: bold;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.form-container button:hover {
+  background: #00a95d;
+}
+
+.form-container .retour {
+  text-align: center;
+  margin-top: 1rem;
+}
+
+.form-container .retour a {
+  color: #fff;
+  text-decoration: underline;
+}
